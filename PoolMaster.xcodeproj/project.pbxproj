@@ -6,8 +6,51 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3D4022762EBED18C004740E3 /* Intents.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3D4022752EBED18C004740E3 /* Intents.framework */; };
+		3D4022812EBED18C004740E3 /* IntentsUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3D4022802EBED18C004740E3 /* IntentsUI.framework */; };
+		3D40228B2EBED18C004740E3 /* PoolMasterIntentsUI.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 3D40227F2EBED18C004740E3 /* PoolMasterIntentsUI.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		3D40228E2EBED18C004740E3 /* PoolMasterIntents.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 3D4022732EBED18C004740E3 /* PoolMasterIntents.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3D4022892EBED18C004740E3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3D4022152EBEB0E3004740E3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3D40227E2EBED18C004740E3;
+			remoteInfo = PoolMasterIntentsUI;
+		};
+		3D40228C2EBED18C004740E3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3D4022152EBEB0E3004740E3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3D4022722EBED18C004740E3;
+			remoteInfo = PoolMasterIntents;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		3D4022972EBED18C004740E3 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				3D40228E2EBED18C004740E3 /* PoolMasterIntents.appex in Embed Foundation Extensions */,
+				3D40228B2EBED18C004740E3 /* PoolMasterIntentsUI.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		3D40221D2EBEB0E3004740E3 /* PoolMaster.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PoolMaster.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3D4022732EBED18C004740E3 /* PoolMasterIntents.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PoolMasterIntents.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		3D4022752EBED18C004740E3 /* Intents.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Intents.framework; path = System/Library/Frameworks/Intents.framework; sourceTree = SDKROOT; };
+		3D40227F2EBED18C004740E3 /* PoolMasterIntentsUI.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PoolMasterIntentsUI.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		3D4022802EBED18C004740E3 /* IntentsUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IntentsUI.framework; path = System/Library/Frameworks/IntentsUI.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -18,6 +61,27 @@
 			);
 			target = 3D40221C2EBEB0E3004740E3 /* PoolMaster */;
 		};
+		3D4022922EBED18C004740E3 /* Exceptions for "PoolMasterIntentsUI" folder in "PoolMasterIntentsUI" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 3D40227E2EBED18C004740E3 /* PoolMasterIntentsUI */;
+		};
+		3D4022962EBED18C004740E3 /* Exceptions for "PoolMasterIntents" folder in "PoolMasterIntents" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 3D4022722EBED18C004740E3 /* PoolMasterIntents */;
+		};
+		3D4022992EBED38B004740E3 /* Exceptions for "PoolMaster" folder in "PoolMasterIntents" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				CheckPoolStatus.intentdefinition,
+			);
+			target = 3D4022722EBED18C004740E3 /* PoolMasterIntents */;
+		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -25,8 +89,25 @@
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
 				3D40222D2EBEB0E5004740E3 /* Exceptions for "PoolMaster" folder in "PoolMaster" target */,
+				3D4022992EBED38B004740E3 /* Exceptions for "PoolMaster" folder in "PoolMasterIntents" target */,
 			);
 			path = PoolMaster;
+			sourceTree = "<group>";
+		};
+		3D4022772EBED18C004740E3 /* PoolMasterIntents */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3D4022962EBED18C004740E3 /* Exceptions for "PoolMasterIntents" folder in "PoolMasterIntents" target */,
+			);
+			path = PoolMasterIntents;
+			sourceTree = "<group>";
+		};
+		3D4022822EBED18C004740E3 /* PoolMasterIntentsUI */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3D4022922EBED18C004740E3 /* Exceptions for "PoolMasterIntentsUI" folder in "PoolMasterIntentsUI" target */,
+			);
+			path = PoolMasterIntentsUI;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -39,6 +120,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		3D4022702EBED18C004740E3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3D4022762EBED18C004740E3 /* Intents.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3D40227C2EBED18C004740E3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3D4022812EBED18C004740E3 /* IntentsUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -46,6 +143,9 @@
 			isa = PBXGroup;
 			children = (
 				3D40221F2EBEB0E3004740E3 /* PoolMaster */,
+				3D4022772EBED18C004740E3 /* PoolMasterIntents */,
+				3D4022822EBED18C004740E3 /* PoolMasterIntentsUI */,
+				3D4022742EBED18C004740E3 /* Frameworks */,
 				3D40221E2EBEB0E3004740E3 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -54,8 +154,19 @@
 			isa = PBXGroup;
 			children = (
 				3D40221D2EBEB0E3004740E3 /* PoolMaster.app */,
+				3D4022732EBED18C004740E3 /* PoolMasterIntents.appex */,
+				3D40227F2EBED18C004740E3 /* PoolMasterIntentsUI.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		3D4022742EBED18C004740E3 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3D4022752EBED18C004740E3 /* Intents.framework */,
+				3D4022802EBED18C004740E3 /* IntentsUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -68,10 +179,13 @@
 				3D4022192EBEB0E3004740E3 /* Sources */,
 				3D40221A2EBEB0E3004740E3 /* Frameworks */,
 				3D40221B2EBEB0E3004740E3 /* Resources */,
+				3D4022972EBED18C004740E3 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				3D40228A2EBED18C004740E3 /* PBXTargetDependency */,
+				3D40228D2EBED18C004740E3 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				3D40221F2EBEB0E3004740E3 /* PoolMaster */,
@@ -82,6 +196,50 @@
 			productName = PoolMaster;
 			productReference = 3D40221D2EBEB0E3004740E3 /* PoolMaster.app */;
 			productType = "com.apple.product-type.application";
+		};
+		3D4022722EBED18C004740E3 /* PoolMasterIntents */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3D4022932EBED18C004740E3 /* Build configuration list for PBXNativeTarget "PoolMasterIntents" */;
+			buildPhases = (
+				3D40226F2EBED18C004740E3 /* Sources */,
+				3D4022702EBED18C004740E3 /* Frameworks */,
+				3D4022712EBED18C004740E3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				3D4022772EBED18C004740E3 /* PoolMasterIntents */,
+			);
+			name = PoolMasterIntents;
+			packageProductDependencies = (
+			);
+			productName = PoolMasterIntents;
+			productReference = 3D4022732EBED18C004740E3 /* PoolMasterIntents.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		3D40227E2EBED18C004740E3 /* PoolMasterIntentsUI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3D40228F2EBED18C004740E3 /* Build configuration list for PBXNativeTarget "PoolMasterIntentsUI" */;
+			buildPhases = (
+				3D40227B2EBED18C004740E3 /* Sources */,
+				3D40227C2EBED18C004740E3 /* Frameworks */,
+				3D40227D2EBED18C004740E3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				3D4022822EBED18C004740E3 /* PoolMasterIntentsUI */,
+			);
+			name = PoolMasterIntentsUI;
+			packageProductDependencies = (
+			);
+			productName = PoolMasterIntentsUI;
+			productReference = 3D40227F2EBED18C004740E3 /* PoolMasterIntentsUI.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -94,6 +252,12 @@
 				LastUpgradeCheck = 2610;
 				TargetAttributes = {
 					3D40221C2EBEB0E3004740E3 = {
+						CreatedOnToolsVersion = 26.1;
+					};
+					3D4022722EBED18C004740E3 = {
+						CreatedOnToolsVersion = 26.1;
+					};
+					3D40227E2EBED18C004740E3 = {
 						CreatedOnToolsVersion = 26.1;
 					};
 				};
@@ -113,12 +277,28 @@
 			projectRoot = "";
 			targets = (
 				3D40221C2EBEB0E3004740E3 /* PoolMaster */,
+				3D4022722EBED18C004740E3 /* PoolMasterIntents */,
+				3D40227E2EBED18C004740E3 /* PoolMasterIntentsUI */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		3D40221B2EBEB0E3004740E3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3D4022712EBED18C004740E3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3D40227D2EBED18C004740E3 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -135,7 +315,34 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		3D40226F2EBED18C004740E3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3D40227B2EBED18C004740E3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3D40228A2EBED18C004740E3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3D40227E2EBED18C004740E3 /* PoolMasterIntentsUI */;
+			targetProxy = 3D4022892EBED18C004740E3 /* PBXContainerItemProxy */;
+		};
+		3D40228D2EBED18C004740E3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3D4022722EBED18C004740E3 /* PoolMasterIntents */;
+			targetProxy = 3D40228C2EBED18C004740E3 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		3D40222F2EBEB0E5004740E3 /* Debug */ = {
@@ -344,6 +551,128 @@
 			};
 			name = Release;
 		};
+		3D4022902EBED18C004740E3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 75ZWJ63HH4;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PoolMasterIntentsUI/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PoolMasterIntentsUI;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = grupoDantas.PoolMaster.PoolMasterIntentsUI;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3D4022912EBED18C004740E3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 75ZWJ63HH4;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PoolMasterIntentsUI/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PoolMasterIntentsUI;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = grupoDantas.PoolMaster.PoolMasterIntentsUI;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3D4022942EBED18C004740E3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 75ZWJ63HH4;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PoolMasterIntents/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PoolMasterIntents;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = grupoDantas.PoolMaster.PoolMasterIntents;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3D4022952EBED18C004740E3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 75ZWJ63HH4;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PoolMasterIntents/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PoolMasterIntents;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = grupoDantas.PoolMaster.PoolMasterIntents;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -361,6 +690,24 @@
 			buildConfigurations = (
 				3D40222F2EBEB0E5004740E3 /* Debug */,
 				3D4022302EBEB0E5004740E3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3D40228F2EBED18C004740E3 /* Build configuration list for PBXNativeTarget "PoolMasterIntentsUI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D4022902EBED18C004740E3 /* Debug */,
+				3D4022912EBED18C004740E3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3D4022932EBED18C004740E3 /* Build configuration list for PBXNativeTarget "PoolMasterIntents" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D4022942EBED18C004740E3 /* Debug */,
+				3D4022952EBED18C004740E3 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
